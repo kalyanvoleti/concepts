@@ -1,0 +1,52 @@
+<Students>
+    <Student>
+        <name>Alex Carter</name>
+        <email>alex.carter@samplemail.com</email>
+        <addresses>
+            <address type="permanent">
+                <doorno>101</doorno>
+                <street>Elm Street</street>
+                <city>Brookfield</city>
+            </address>
+            <address type="current">
+                <doorno>202</doorno>
+                <street>Pine Avenue</street>
+                <city>Fairview</city>
+            </address>
+        </addresses>
+    </Student>
+
+    <Student>
+        <name>Maria Lopez</name>
+        <email>maria.lopez@samplemail.com</email>
+        <addresses>
+            <address type="permanent">
+                <doorno>303</doorno>
+                <street>Cedar Road</street>
+                <city>Hillview</city>
+            </address>
+            <address type="current">
+                <doorno>404</doorno>
+                <street>Birch Lane</street>
+                <city>Lakeside</city>
+            </address>
+        </addresses>
+    </Student>
+
+    <Student>
+        <name>David Smith</name>
+        <email>david.smith@samplemail.com</email>
+        <addresses>
+            <address type="permanent">
+                <doorno>505</doorno>
+                <street>Willow Street</street>
+                <city>Greenfield</city>
+            </address>
+            <address type="current">
+                <doorno>606</doorno>
+                <street>Maple Avenue</street>
+                <city>Riverside</city>
+            </address>
+        </addresses>
+    </Student>
+</Students>

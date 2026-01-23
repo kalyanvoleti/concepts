@@ -1,0 +1,58 @@
+{
+  "students": [
+    {
+      "name": "Alex Carter",
+      "email": "alex.carter@samplemail.com",
+      "addresses": [
+        {
+          "type": "permanent",
+          "doorno": 101,
+          "street": "Elm Street",
+          "city": "Brookfield"
+        },
+        {
+          "type": "current",
+          "doorno": 202,
+          "street": "Pine Avenue",
+          "city": "Fairview"
+        }
+      ]
+    },
+    {
+      "name": "Maria Lopez",
+      "email": "maria.lopez@samplemail.com",
+      "addresses": [
+        {
+          "type": "permanent",
+          "doorno": 303,
+          "street": "Cedar Road",
+          "city": "Hillview"
+        },
+        {
+          "type": "current",
+          "doorno": 404,
+          "street": "Birch Lane",
+          "city": "Lakeside"
+        }
+      ]
+    },
+    {
+      "name": "David Smith",
+      "email": "david.smith@samplemail.com",
+      "addresses": [
+        {
+          "type": "permanent",
+          "doorno": 505,
+          "street": "Willow Street",
+          "city": "Greenfield"
+        },
+        {
+          "type": "current",
+          "doorno": 606,
+          "street": "Maple Avenue",
+          "city": "Riverside"
+        }
+      ]
+    }
+  ]
+}

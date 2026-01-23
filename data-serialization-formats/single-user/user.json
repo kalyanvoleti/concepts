@@ -1,0 +1,22 @@
+{
+  "students": [
+    {
+      "name": "Alex Carter",
+      "email": "alex.carter@samplemail.com",
+      "addresses": [
+        {
+          "type": "permanent",
+          "doorno": 101,
+          "street": "Elm Street",
+          "city": "Brookfield"
+        },
+        {
+          "type": "current",
+          "doorno": 202,
+          "street": "Pine Avenue",
+          "city": "Fairview"
+        }
+      ]
+    }
+  ]
+}

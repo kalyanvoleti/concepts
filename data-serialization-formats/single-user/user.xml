@@ -1,0 +1,18 @@
+<Students>
+    <Student>
+        <name>Alex Carter</name>
+        <email>alex.carter@samplemail.com</email>
+        <addresses>
+            <address type="permanent">
+                <doorno>101</doorno>
+                <street>Elm Street</street>
+                <city>Brookfield</city>
+            </address>
+            <address type="current">
+                <doorno>202</doorno>
+                <street>Pine Avenue</street>
+                <city>Fairview</city>
+            </address>
+        </addresses>
+    </Student>
+</Students>
